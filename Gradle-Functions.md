@@ -13,3 +13,7 @@ Gradle generates a Java Archive executable file along with all the required depe
 # Linting
 
 Linters scan the code for irregularities and kicks up an error when something doesn't conform to the formatting standards.
+
+# Results of Github Actions
+
+![actions](https://user-images.githubusercontent.com/97962691/235319735-348ea6cc-8c1f-4bce-92af-fdd63cc16580.PNG)
